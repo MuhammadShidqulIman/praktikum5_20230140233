@@ -21,7 +21,7 @@ public class UserController {
     public String login(@RequestParam String username,
                         @RequestParam String password,
                         Model model) {
-        if (username.equels(USERNAME) && password.equals(PASSWORD)) {
+        if (username.equals(USERNAME) && password.equals(PASSWORD)) {
             return "home";
         } else {
             model.addAttribute("error",
